@@ -1,0 +1,10 @@
+{
+  "name": "SIG, SA - Gestão Operacional",
+  "description": "Website institucional e plataforma operacional da SIG, SA - Serviços Integrados de Gestão Operacional. Nós gerimos a complexidade por si.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
