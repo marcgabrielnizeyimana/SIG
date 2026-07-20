@@ -8,11 +8,11 @@
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://ais-pre-oyjr4tqi4qltpah4ayqprx-567726474508.europe-west2.run.app/logo.png</image:loc>
+      <image:loc>https://ais-pre-oyjr4tqi4qltpah4ayqprx-567726474508.europe-west2.run.app/assets/images/logo_oficial.png</image:loc>
       <image:title>SIG, SA - Soluções Integradas de Gestão</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://ais-pre-oyjr4tqi4qltpah4ayqprx-567726474508.europe-west2.run.app/capa-empresa.jpg</image:loc>
+      <image:loc>https://ais-pre-oyjr4tqi4qltpah4ayqprx-567726474508.europe-west2.run.app/assets/images/capa-empresa.png</image:loc>
       <image:title>SIG, SA - Gestão Operacional</image:title>
     </image:image>
   </url>
@@ -23,7 +23,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://ais-pre-oyjr4tqi4qltpah4ayqprx-567726474508.europe-west2.run.app/capa-empresa.jpg</image:loc>
+      <image:loc>https://ais-pre-oyjr4tqi4qltpah4ayqprx-567726474508.europe-west2.run.app/assets/images/capa-empresa.png</image:loc>
       <image:title>SIG, SA - Sobre Nós</image:title>
     </image:image>
   </url>
@@ -34,19 +34,19 @@
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
-      <image:loc>https://ais-pre-oyjr4tqi4qltpah4ayqprx-567726474508.europe-west2.run.app/capa-care-auto.jpg</image:loc>
+      <image:loc>https://ais-pre-oyjr4tqi4qltpah4ayqprx-567726474508.europe-west2.run.app/assets/images/capa-care-auto.png</image:loc>
       <image:title>SIG Care Auto - Gestão de Sinistros e Assistência</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://ais-pre-oyjr4tqi4qltpah4ayqprx-567726474508.europe-west2.run.app/auto-concierge-slide-1.jpg</image:loc>
+      <image:loc>https://ais-pre-oyjr4tqi4qltpah4ayqprx-567726474508.europe-west2.run.app/assets/images/auto-concierge-slide-1.png</image:loc>
       <image:title>Assistência em Viagem e Reboque 24/7</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://ais-pre-oyjr4tqi4qltpah4ayqprx-567726474508.europe-west2.run.app/auto-concierge-slide-2.jpg</image:loc>
+      <image:loc>https://ais-pre-oyjr4tqi4qltpah4ayqprx-567726474508.europe-west2.run.app/assets/images/auto-concierge-slide-2.png</image:loc>
       <image:title>Logística e Transporte de Viaturas</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://ais-pre-oyjr4tqi4qltpah4ayqprx-567726474508.europe-west2.run.app/auto-concierge-slide-3.jpg</image:loc>
+      <image:loc>https://ais-pre-oyjr4tqi4qltpah4ayqprx-567726474508.europe-west2.run.app/assets/images/auto-concierge-slide-3.png</image:loc>
       <image:title>Gestão Integrada de Sinistros</image:title>
     </image:image>
   </url>
@@ -57,15 +57,15 @@
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
-      <image:loc>https://ais-pre-oyjr4tqi4qltpah4ayqprx-567726474508.europe-west2.run.app/procurement-slide-1.jpg</image:loc>
+      <image:loc>https://ais-pre-oyjr4tqi4qltpah4ayqprx-567726474508.europe-west2.run.app/assets/images/procurement-slide-1.png</image:loc>
       <image:title>Procurement e Logística Global</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://ais-pre-oyjr4tqi4qltpah4ayqprx-567726474508.europe-west2.run.app/procurement-slide-2.jpg</image:loc>
+      <image:loc>https://ais-pre-oyjr4tqi4qltpah4ayqprx-567726474508.europe-west2.run.app/assets/images/procurement-slide-2.png</image:loc>
       <image:title>Cadeia de Abastecimento Integrada</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://ais-pre-oyjr4tqi4qltpah4ayqprx-567726474508.europe-west2.run.app/procurement-slide-3.jpg</image:loc>
+      <image:loc>https://ais-pre-oyjr4tqi4qltpah4ayqprx-567726474508.europe-west2.run.app/assets/images/procurement-slide-3.png</image:loc>
       <image:title>Controlo e Otimização de Compras</image:title>
     </image:image>
   </url>
@@ -76,15 +76,15 @@
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
-      <image:loc>https://ais-pre-oyjr4tqi4qltpah4ayqprx-567726474508.europe-west2.run.app/property-mgmt-slide-1.jpg</image:loc>
+      <image:loc>https://ais-pre-oyjr4tqi4qltpah4ayqprx-567726474508.europe-west2.run.app/assets/images/property-mgmt-slide-1.png</image:loc>
       <image:title>Property Management - Gestão de Imóveis</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://ais-pre-oyjr4tqi4qltpah4ayqprx-567726474508.europe-west2.run.app/property-mgmt-slide-2.jpg</image:loc>
+      <image:loc>https://ais-pre-oyjr4tqi4qltpah4ayqprx-567726474508.europe-west2.run.app/assets/images/property-mgmt-slide-2.png</image:loc>
       <image:title>Manutenção de Edifícios e Instalações</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://ais-pre-oyjr4tqi4qltpah4ayqprx-567726474508.europe-west2.run.app/property-mgmt-slide-3.jpg</image:loc>
+      <image:loc>https://ais-pre-oyjr4tqi4qltpah4ayqprx-567726474508.europe-west2.run.app/assets/images/property-mgmt-slide-3.png</image:loc>
       <image:title>Gestão de Ativos Imobiliários</image:title>
     </image:image>
   </url>
@@ -95,15 +95,15 @@
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
-      <image:loc>https://ais-pre-oyjr4tqi4qltpah4ayqprx-567726474508.europe-west2.run.app/business-hub-slide-1.jpg</image:loc>
+      <image:loc>https://ais-pre-oyjr4tqi4qltpah4ayqprx-567726474508.europe-west2.run.app/assets/images/business-hub-slide-1.png</image:loc>
       <image:title>Business Hub - Escritórios Virtuais e Coworking</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://ais-pre-oyjr4tqi4qltpah4ayqprx-567726474508.europe-west2.run.app/business-hub-slide-2.jpg</image:loc>
+      <image:loc>https://ais-pre-oyjr4tqi4qltpah4ayqprx-567726474508.europe-west2.run.app/assets/images/business-hub-slide-2.png</image:loc>
       <image:title>Salas de Reuniões Equipadas</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://ais-pre-oyjr4tqi4qltpah4ayqprx-567726474508.europe-west2.run.app/business-hub-slide-3.jpg</image:loc>
+      <image:loc>https://ais-pre-oyjr4tqi4qltpah4ayqprx-567726474508.europe-west2.run.app/assets/images/business-hub-slide-3.png</image:loc>
       <image:title>Infraestrutura e Apoio Administrativo</image:title>
     </image:image>
   </url>
@@ -114,7 +114,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://ais-pre-oyjr4tqi4qltpah4ayqprx-567726474508.europe-west2.run.app/capa-contactos.jpg</image:loc>
+      <image:loc>https://ais-pre-oyjr4tqi4qltpah4ayqprx-567726474508.europe-west2.run.app/assets/images/capa-contactos.png</image:loc>
       <image:title>Contactos - SIG, SA</image:title>
     </image:image>
   </url>

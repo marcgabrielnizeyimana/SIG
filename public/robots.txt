@@ -1,12 +1,6 @@
 User-agent: *
 Allow: /
-Allow: /logo.png
-Allow: /capa-empresa.jpg
-Allow: /capa-care-auto.jpg
-Allow: /capa-contactos.jpg
-Allow: /business-hub-slide-*.jpg
-Allow: /auto-concierge-slide-*.jpg
-Allow: /procurement-slide-*.jpg
-Allow: /property-mgmt-slide-*.jpg
+Allow: /assets/images/
+Allow: /assets/images/*.png
 
 Sitemap: https://ais-pre-oyjr4tqi4qltpah4ayqprx-567726474508.europe-west2.run.app/sitemap.xml
