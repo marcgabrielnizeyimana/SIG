@@ -4,11 +4,7 @@ export function getProcurementHtml(): string {
   const data = SERVICES_DATA.procurement;
 
   const CAROUSEL_IMAGES = [
-    "/assets/images/procurement-slide-1.png",
-    "/assets/images/procurement-slide-2.png",
-    "/assets/images/procurement-slide-3.png",
-    "/assets/images/procurement-slide-4.png",
-    "/assets/images/procurement-slide-5.png"
+    "/assets/images/capa-empresa.png"
   ];
 
   const carouselSlides = CAROUSEL_IMAGES.map((img, index) => {

@@ -4,11 +4,7 @@ export function getBusinessHubHtml(): string {
   const data = SERVICES_DATA.business_hub;
 
   const CAROUSEL_IMAGES = [
-    "/assets/images/business-hub-slide-1.png",
-    "/assets/images/business-hub-slide-2.png",
-    "/assets/images/business-hub-slide-3.png",
-    "/assets/images/business-hub-slide-4.png",
-    "/assets/images/business-hub-slide-5.png"
+    "/assets/images/capa-empresa.png"
   ];
 
   const carouselSlides = CAROUSEL_IMAGES.map((img, index) => {

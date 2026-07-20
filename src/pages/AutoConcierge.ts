@@ -4,11 +4,7 @@ export function getAutoConciergeHtml(): string {
   const data = SERVICES_DATA.auto_concierge;
   
   const CAROUSEL_IMAGES = [
-    "/assets/images/auto-concierge-slide-1.png",
-    "/assets/images/auto-concierge-slide-2.png",
-    "/assets/images/auto-concierge-slide-3.png",
-    "/assets/images/auto-concierge-slide-4.png",
-    "/assets/images/auto-concierge-slide-5.png"
+    "/assets/images/capa-care-auto.png"
   ];
 
   const carouselSlides = CAROUSEL_IMAGES.map((img, index) => {

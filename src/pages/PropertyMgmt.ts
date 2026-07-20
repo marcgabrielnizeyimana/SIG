@@ -4,10 +4,7 @@ export function getPropertyMgmtHtml(): string {
   const data = SERVICES_DATA.property_mgmt;
 
   const CAROUSEL_IMAGES = [
-    "/assets/images/property-mgmt-slide-1.png",
-    "/assets/images/property-mgmt-slide-2.png",
-    "/assets/images/property-mgmt-slide-3.png",
-    "/assets/images/property-mgmt-slide-4.png"
+    "/assets/images/capa-empresa.png"
   ];
 
   const carouselSlides = CAROUSEL_IMAGES.map((img, index) => {
