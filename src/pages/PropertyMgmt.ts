@@ -4,15 +4,30 @@ export function getPropertyMgmtHtml(): string {
   const data = SERVICES_DATA.property_mgmt;
 
   const CAROUSEL_IMAGES = [
-    "/assets/images/capa-empresa.png"
+    {
+      src: "/assets/images/property-mgmt-slide-1.png",
+      alt: "SIG Property Management - Gestão de Infraestruturas e Manutenção Integrada"
+    },
+    {
+      src: "/assets/images/property-mgmt-slide-2.png",
+      alt: "SIG Property Management - Limpeza Industrial e Manutenção de Instalações Corporativas"
+    },
+    {
+      src: "/assets/images/property-mgmt-slide-3.png",
+      alt: "SIG Property Management - Gestão Preventiva de Equipamentos e Geradores Elétricos"
+    },
+    {
+      src: "/assets/images/property-mgmt-slide-4.png",
+      alt: "SIG Property Management - Auditoria Técnica e Monitorização de Ativos Imobiliários"
+    }
   ];
 
-  const carouselSlides = CAROUSEL_IMAGES.map((img, index) => {
+  const carouselSlides = CAROUSEL_IMAGES.map((item, index) => {
     return `
       <img
-        src="${img}"
-        alt="SIG Property Management - Slide ${index + 1}"
-        class="prop-carousel-slide absolute inset-0 w-full h-full object-cover transition-all duration-800 ease-in-out ${index === 0 ? "" : "opacity-0"}"
+        src="${item.src}"
+        alt="${item.alt}"
+        class="prop-carousel-slide absolute inset-0 w-full h-full object-cover transition-all duration-1000 ease-in-out ${index === 0 ? "" : "opacity-0"}"
         referrerpolicy="no-referrer"
       />
     `;
