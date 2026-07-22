@@ -4,15 +4,30 @@ export function getBusinessHubHtml(): string {
   const data = SERVICES_DATA.business_hub;
 
   const CAROUSEL_IMAGES = [
-    "/assets/images/capa-empresa.png"
+    {
+      src: "/assets/images/business-hub-slide-1.png",
+      alt: "SIG Business Hub - Escritórios Virtuais de Prestígio em Maputo"
+    },
+    {
+      src: "/assets/images/business-hub-slide-2.png",
+      alt: "SIG Business Hub - Espaços de Coworking e Salas de Reunião Equipadas"
+    },
+    {
+      src: "/assets/images/business-hub-slide-3.png",
+      alt: "SIG Business Hub - Day Offices e Domiciliação de Empresas"
+    },
+    {
+      src: "/assets/images/business-hub-slide-4.png",
+      alt: "SIG Business Hub - Soluções Flexíveis de Escritório e Apoio Operacional"
+    }
   ];
 
-  const carouselSlides = CAROUSEL_IMAGES.map((img, index) => {
+  const carouselSlides = CAROUSEL_IMAGES.map((item, index) => {
     return `
       <img
-        src="${img}"
-        alt="SIG Business Hub - Slide ${index + 1}"
-        class="hub-carousel-slide absolute inset-0 w-full h-full object-cover transition-all duration-800 ease-in-out ${index === 0 ? "" : "opacity-0"}"
+        src="${item.src}"
+        alt="${item.alt}"
+        class="hub-carousel-slide absolute inset-0 w-full h-full object-cover transition-all duration-1000 ease-in-out ${index === 0 ? "" : "opacity-0"}"
         referrerpolicy="no-referrer"
       />
     `;
