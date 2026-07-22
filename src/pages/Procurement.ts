@@ -4,15 +4,34 @@ export function getProcurementHtml(): string {
   const data = SERVICES_DATA.procurement;
 
   const CAROUSEL_IMAGES = [
-    "/assets/images/capa-empresa.png"
+    {
+      src: "/assets/images/procurement-slide-1.png",
+      alt: "SIG Procurement - Fornecimento Global, Cotações e Importação de Peças"
+    },
+    {
+      src: "/assets/images/procurement-slide-2.png",
+      alt: "SIG Procurement - Otimização de Processos de Compra e Abastecimento de Empresas"
+    },
+    {
+      src: "/assets/images/procurement-slide-3.png",
+      alt: "SIG Procurement - Desembaraço Aduaneiro e Logística de Peças em Moçambique"
+    },
+    {
+      src: "/assets/images/procurement-slide-4.png",
+      alt: "SIG Procurement - Cadeia de Abastecimento Transparente e Rápida de Peças Industriais"
+    },
+    {
+      src: "/assets/images/procurement-slide-5.png",
+      alt: "SIG Procurement - Distribuição Integrada e Entrega Direta de Peças Mecânicas"
+    }
   ];
 
-  const carouselSlides = CAROUSEL_IMAGES.map((img, index) => {
+  const carouselSlides = CAROUSEL_IMAGES.map((item, index) => {
     return `
       <img
-        src="${img}"
-        alt="SIG Procurement - Slide ${index + 1}"
-        class="proc-carousel-slide absolute inset-0 w-full h-full object-cover transition-all duration-800 ease-in-out ${index === 0 ? "" : "opacity-0"}"
+        src="${item.src}"
+        alt="${item.alt}"
+        class="proc-carousel-slide absolute inset-0 w-full h-full object-cover transition-all duration-1000 ease-in-out ${index === 0 ? "" : "opacity-0"}"
         referrerpolicy="no-referrer"
       />
     `;
