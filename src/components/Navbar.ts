@@ -92,7 +92,7 @@ export function getNavbarHtml(currentPage: string): string {
 
       <!-- Mobile Menu Panel -->
       <div
-        class="lg:hidden bg-white border-b border-slate-200 shadow-md hidden"
+        class="lg:hidden bg-white border-b border-slate-200 shadow-md hidden max-h-[calc(100vh-5rem)] overflow-y-auto"
         id="mobile-menu-container"
       >
         <div class="px-2 pt-2 pb-4 space-y-1">
