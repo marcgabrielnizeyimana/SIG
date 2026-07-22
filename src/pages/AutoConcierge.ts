@@ -4,15 +4,34 @@ export function getAutoConciergeHtml(): string {
   const data = SERVICES_DATA.auto_concierge;
   
   const CAROUSEL_IMAGES = [
-    "/assets/images/capa-care-auto.png"
+    {
+      src: "/assets/images/auto-concierge-slide-1.png",
+      alt: "SIG Care Auto - Gestão Integrada de Sinistros e Assistência Automóvel"
+    },
+    {
+      src: "/assets/images/auto-concierge-slide-2.png",
+      alt: "SIG Care Auto - Logística, Transporte e Entrega de Viaturas em Maputo"
+    },
+    {
+      src: "/assets/images/auto-concierge-slide-3.png",
+      alt: "SIG Care Auto - Manutenção Preventiva e Apoio Técnico de Veículos"
+    },
+    {
+      src: "/assets/images/auto-concierge-slide-4.png",
+      alt: "SIG Care Auto - Reboque e Assistência Rodoviária de Viaturas 24 horas"
+    },
+    {
+      src: "/assets/images/auto-concierge-slide-5.png",
+      alt: "SIG Care Auto - Inspeção, Auditoria e Supervisão de Oficinas Mecânicas"
+    }
   ];
 
-  const carouselSlides = CAROUSEL_IMAGES.map((img, index) => {
+  const carouselSlides = CAROUSEL_IMAGES.map((item, index) => {
     return `
       <img
-        src="${img}"
-        alt="SIG Care Auto - Slide ${index + 1}"
-        class="carousel-slide absolute inset-0 w-full h-full object-cover transition-all duration-800 ease-in-out ${index === 0 ? "" : "opacity-0"}"
+        src="${item.src}"
+        alt="${item.alt}"
+        class="carousel-slide absolute inset-0 w-full h-full object-cover transition-all duration-1000 ease-in-out ${index === 0 ? "" : "opacity-0"}"
         referrerpolicy="no-referrer"
       />
     `;
