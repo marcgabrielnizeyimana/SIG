@@ -10,28 +10,27 @@
 /* Entrance animation styles */
 .animate-on-scroll {
   opacity: 0;
-  transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1), filter 0.8s cubic-bezier(0.16, 1, 0.3, 1);
-  will-change: opacity, transform, filter;
+  transition: opacity 0.5s cubic-bezier(0.16, 1, 0.3, 1), transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .animate-on-scroll.slide-up {
-  transform: translateY(40px);
+  transform: translateY(20px);
 }
 
 .animate-on-scroll.slide-down {
-  transform: translateY(-40px);
+  transform: translateY(-20px);
 }
 
 .animate-on-scroll.slide-left {
-  transform: translateX(-50px);
+  transform: translateX(-30px);
 }
 
 .animate-on-scroll.slide-right {
-  transform: translateX(50px);
+  transform: translateX(30px);
 }
 
 .animate-on-scroll.zoom-in {
-  transform: scale(0.92);
+  transform: scale(0.96);
 }
 
 /* Active states for entrance animations */
@@ -40,15 +39,18 @@
   transform: translate(0) scale(1) !important;
 }
 
-/* Scroll-driven blur & scale effect configurations */
-#page-content-slot section {
-  will-change: filter, transform, opacity;
-  transition: filter 0.4s cubic-bezier(0.16, 1, 0.3, 1), transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+/* Scroll-driven blur & scale effect configurations - limited to desktop for peak performance */
+@media (min-width: 1024px) {
+  #page-content-slot section {
+    will-change: filter, transform, opacity;
+    transition: filter 0.3s cubic-bezier(0.16, 1, 0.3, 1), transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  #page-content-slot section:hover {
+    filter: blur(0px) !important;
+    opacity: 1 !important;
+    transform: scale(1) !important;
+  }
 }
 
-#page-content-slot section:hover {
-  filter: blur(0px) !important;
-  opacity: 1 !important;
-  transform: scale(1) !important;
-}
 

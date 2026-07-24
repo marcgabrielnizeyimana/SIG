@@ -37,7 +37,11 @@ function navigate(pageId: string, pushToHash: boolean = true) {
   currentPage = pageId;
 
   if (pushToHash) {
-    window.location.hash = pageId;
+    if (pageId === "home") {
+      history.replaceState(null, "", window.location.pathname + window.location.search);
+    } else {
+      window.location.hash = pageId;
+    }
   }
 
   // Scroll to top instantly
@@ -153,7 +157,7 @@ function initPageAnimations() {
       const el = p as HTMLElement;
       if (el.closest(".grid > div") || el.closest(".card") || el.closest("ul")) return;
       el.classList.add("animate-on-scroll", "slide-up");
-      el.style.transitionDelay = "0.1s";
+      el.style.transitionDelay = "0.08s";
     });
 
     // 3. Prepare grids, cards, list items, and interactive items
@@ -171,8 +175,8 @@ function initPageAnimations() {
         el.classList.add("slide-right");
       }
       
-      // Stagger delays
-      const staggerDelay = 0.1 + (index * 0.08);
+      // Stagger delays slightly shorter for quick responsiveness
+      const staggerDelay = 0.05 + (index * 0.05);
       el.style.transitionDelay = `${staggerDelay}s`;
     });
 
@@ -180,7 +184,6 @@ function initPageAnimations() {
     const mediaElements = section.querySelectorAll("img, .carousel-container, #auto-carousel-wrapper, #prop-carousel-wrapper, #proc-carousel-wrapper, #hub-carousel-wrapper");
     mediaElements.forEach((media) => {
       const el = media as HTMLElement;
-      // Skip individual slider images inside carousels to preserve automatic slideshow functionality
       if (
         el.classList.contains("carousel-slide") || 
         el.classList.contains("prop-carousel-slide") || 
@@ -190,42 +193,70 @@ function initPageAnimations() {
         return;
       }
       el.classList.add("animate-on-scroll", "zoom-in");
-      el.style.transitionDelay = "0.15s";
+      el.style.transitionDelay = "0.1s";
     });
+  });
 
-    // 5. IntersectionObserver for elegant element slide-ins
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          const animatable = entry.target.querySelectorAll(".animate-on-scroll");
-          animatable.forEach((child) => {
-            child.classList.add("is-visible");
-          });
-          observer.unobserve(entry.target);
+  // Track currently visible sections for optimized scroll rendering
+  const visibleSections = new Set<HTMLElement>();
+
+  // 5. IntersectionObserver for elegant element slide-ins & tracking active sections
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      const sectionEl = entry.target as HTMLElement;
+      if (entry.isIntersecting) {
+        visibleSections.add(sectionEl);
+        // Staggered reveal of elements inside the active section
+        const animatable = sectionEl.querySelectorAll(".animate-on-scroll:not(.is-visible)");
+        animatable.forEach((child) => {
+          child.classList.add("is-visible");
+        });
+      } else {
+        visibleSections.delete(sectionEl);
+        // Set out-of-view styles once to prevent rendering overhead on scroll
+        if (window.innerWidth >= 1024) {
+          sectionEl.style.filter = "blur(6px)";
+          sectionEl.style.transform = "scale(0.96) translate3d(0,0,0)";
+          sectionEl.style.opacity = "0.65";
+        } else {
+          sectionEl.style.filter = "";
+          sectionEl.style.transform = "";
+          sectionEl.style.opacity = "";
         }
-      });
-    }, {
-      root: null,
-      threshold: 0.05,
-      rootMargin: "0px 0px -60px 0px"
+      }
     });
+  }, {
+    root: null,
+    threshold: 0.01,
+    rootMargin: "80px 0px 80px 0px" // Trigger slightly before screen entry for immediate feel
+  });
 
+  sections.forEach((section) => {
     observer.observe(section);
   });
 
   // 6. Progressive scroll blur/unblur calculation
+  let isScrolling = false;
+
   const handleScrollBlur = () => {
+    // Completely disable dynamic filter operations on mobile/tablet to avoid GPU/Layout bottlenecks
+    if (window.innerWidth < 1024) {
+      sections.forEach((section) => {
+        const htmlSection = section as HTMLElement;
+        if (htmlSection.style.filter || htmlSection.style.transform || htmlSection.style.opacity) {
+          htmlSection.style.filter = "";
+          htmlSection.style.transform = "";
+          htmlSection.style.opacity = "";
+        }
+      });
+      return;
+    }
+
     const viewportHeight = window.innerHeight;
     const viewportCenter = viewportHeight / 2;
 
-    sections.forEach((section) => {
-      const htmlSection = section as HTMLElement;
+    visibleSections.forEach((htmlSection) => {
       const rect = htmlSection.getBoundingClientRect();
-
-      // Skip elements that are completely offscreen to maximize performance
-      if (rect.bottom < -150 || rect.top > viewportHeight + 150) {
-        return;
-      }
 
       // Calculate distance from center of the viewport to the nearest edge of the section
       let distance = 0;
@@ -237,35 +268,46 @@ function initPageAnimations() {
         distance = 0; // Section covers viewport center (in focus)
       }
 
-      // Normalize distance (maximum effect reached at 55% of the viewport height)
-      const maxDistance = viewportHeight * 0.55;
+      // Normalize distance (maximum effect reached at 50% of the viewport height)
+      const maxDistance = viewportHeight * 0.50;
       const ratio = Math.min(distance / maxDistance, 1);
 
       // Smooth non-linear curve (quadratic) for crisp central focus
       const curveRatio = Math.pow(ratio, 2);
 
-      const blurAmount = curveRatio * 6.5; // Max 6.5px blur
+      const blurAmount = curveRatio * 6.0; // Max 6px blur
       const scaleAmount = 1 - (curveRatio * 0.04); // Down to 96% scale
       const opacityAmount = 1 - (curveRatio * 0.35); // Down to 65% opacity
 
-      // Assign styles dynamically
+      // Assign styles dynamically leveraging GPU acceleration
       htmlSection.style.filter = `blur(${blurAmount}px)`;
-      htmlSection.style.transform = `scale(${scaleAmount})`;
+      htmlSection.style.transform = `scale(${scaleAmount}) translate3d(0,0,0)`;
       htmlSection.style.opacity = `${opacityAmount}`;
     });
+  };
+
+  // Optimized animation frame throttling to eliminate layout thrashing
+  const throttledScroll = () => {
+    if (!isScrolling) {
+      window.requestAnimationFrame(() => {
+        handleScrollBlur();
+        isScrolling = false;
+      });
+      isScrolling = true;
+    }
   };
 
   // Run immediately to configure first view
   handleScrollBlur();
 
   // Attach optimized passive scroll event listener
-  window.addEventListener("scroll", handleScrollBlur, { passive: true });
+  window.addEventListener("scroll", throttledScroll, { passive: true });
 
   // Store cleanup function on window to clear listeners when navigating between routes
   if ((window as any)._cleanupPageScroll) {
     window.removeEventListener("scroll", (window as any)._cleanupPageScroll);
   }
-  (window as any)._cleanupPageScroll = handleScrollBlur;
+  (window as any)._cleanupPageScroll = throttledScroll;
 }
 
 
