@@ -1,6 +1,6 @@
 <div align="center">
 
-![SIG, SA corporate website](assets/banner.jpg)
+![SIG, SA corporate website](banner.jpg)
 
 # 🏢 SIG, SA: Integrated Operations-Management Website
 
@@ -31,13 +31,13 @@
 
 ## 🧭 Site map
 
-![Site map](assets/site_map.png)
+![Site map](site_map.png)
 
 ## 🧩 The four services at a glance
 
 Each service page uses the same pattern: **a problem, a promise, and a clear list of what is included.**
 
-![Service lines](assets/service_lines.png)
+![Service lines](service_lines.png)
 
 ---
 
@@ -46,73 +46,73 @@ Each service page uses the same pattern: **a problem, a promise, and a clear lis
 ### 1 · Home: "We manage the complexity for you"
 The hero states the value proposition in one line, with two buttons: **Solicitar serviço** (request a service) and **Conhecer os serviços** (see the services). The menu highlights the page you are on.
 
-![Home hero](assets/screens/01_home_hero.jpg)
+![Home hero](screens/01_home_hero.jpg)
 
 Below the hero, the page explains the company and its approach: not a mechanic's workshop or a cleaning agency, but a *manager and trusted auditor* that supervises and inspects the work of approved technicians and partners.
 
-![Company introduction](assets/screens/02_home_company.jpg)
+![Company introduction](02_home_company.jpg)
 
 ### 2 · The problem, then the solution
 A section that speaks directly to the visitor's pain: *"Tired of dealing with informal workshops, late suppliers and bureaucratic headaches?"* Four cards answer it: technical audit, cross-border logistics, property readiness and turnkey resolution.
 
-![Problem and solution](assets/screens/03_home_problem.jpg)
+![Problem and solution](screens/03_home_problem.jpg)
 
 ### 3 · Service cards and a four-step process
 Four service cards, each with its own icon, colour, short feature list and a **Solicitar** link, then a numbered process: **1. Get in touch → 2. Assessment and planning → 3. Controlled execution → 4. Delivery and report.**
 
-![Services](assets/screens/04_home_services.jpg)
-![Process](assets/screens/05_home_process.jpg)
+![Services](04_home_services.jpg)
+![Process](05_home_process.jpg)
 
 ### 4 · Call to action
 A dark band asks *"Need logistics or vehicle assistance today?"* and offers the two fastest routes: **WhatsApp** and **call**.
 
-![Call to action](assets/screens/06_home_cta.jpg)
+![Call to action](06_home_cta.jpg)
 
 ### 5 · About: trust through transparency
 The About page explains the company's origin, its four principles (**Convenience, Organisation, Transparency, Efficiency**) and an ethical-commitment card: commercial independence, rigorous technical audit and fast international sourcing. Mission, vision and values follow.
 
-![About hero](assets/screens/07_about_hero.jpg)
-![About story](assets/screens/08_about_story.jpg)
+![About hero](07_about_hero.jpg)
+![About story](08_about_story.jpg)
 
 ### 6 · Care Auto
 *"O teu carro tem um problema. O teu tempo não."* (Your car has a problem. Your time doesn't.) A photo slideshow, a clear explanation of what the service is and is not, and a checklist: computerised diagnosis, coordination with partner garages, original spare parts, insurance and inspection deadlines, and a pick-up and delivery (valet) service.
 
-![Care Auto](assets/screens/09_care_auto.jpg)
-![Care Auto services](assets/screens/10_care_auto_services.jpg)
+![Care Auto](09_care_auto.jpg)
+![Care Auto services](10_care_auto_services.jpg)
 
 ### 7 · Procurement and logistics
 Built for companies that cannot stop: supplier research, assisted purchasing in Mozambique and abroad, freight and customs clearance, consolidation in partner warehouses, Track & Trace and last-mile delivery.
 
-![Procurement](assets/screens/11_procurement.jpg)
-![Procurement services](assets/screens/12_procurement_services.jpg)
+![Procurement](11_procurement.jpg)
+![Procurement services](12_procurement_services.jpg)
 
 ### 8 · Property management
 Two audiences, two cards (**For companies** and **For owners**), followed by a checklist of services under direct supervision: facility management, cleaning and waste, security, utilities and bills, preventive maintenance, administrative support and turnkey office relocation.
 
-![Property](assets/screens/13_property.jpg)
-![Property services](assets/screens/14_property_services.jpg)
+![Property](13_property.jpg)
+![Property services](14_property_services.jpg)
 
 ### 9 · Day offices and business hub
 Flexible desks, equipped meeting rooms and private offices for 2 to 12 people, with fibre internet, backup power, reception, a print centre and a coffee lounge.
 
-![Business hub](assets/screens/15_business_hub.jpg)
-![Business hub amenities](assets/screens/16_business_hub_amenities.jpg)
+![Business hub](15_business_hub.jpg)
+![Business hub amenities](16_business_hub_amenities.jpg)
 
 ### 10 · Contact
 A "Talk to our specialists" page with the head-office details, opening hours, direct email addresses and a **general contact form**: name or organisation, phone, email, city, client type, service of interest, message and a data-privacy consent checkbox linked to the Privacy Policy and Terms of Use.
 
-![Contact](assets/screens/17_contact.jpg)
+![Contact](17_contact.jpg)
 
 ### 11 · Footer on every page
 Operational pillars, direct contacts, head-office address, opening hours, social buttons (Facebook, Instagram, LinkedIn) and links to the Terms of Use and Privacy Policy.
 
-![Footer](assets/screens/18_footer.jpg)
+![Footer](18_footer.jpg)
 
 ---
 
 ## 🎨 Design language
 
-![Design language](assets/design_language.png)
+![Design language](design_language.png)
 
 **Design decisions that matter:**
 - **One message, many pages.** The same sentence ends every page, so the brand promise is remembered.
